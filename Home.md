@@ -1,1 +1,1 @@
-**🖖 Welcome to the 42-notes-public wiki!**
+**🌐 Welcome to the 42-notes-public wiki! 🖖**
