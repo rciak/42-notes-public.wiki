@@ -9,7 +9,6 @@ via the Table of Content
  | ---------: | ---------: | ----: | :---------- |
  | 24.04.2025 | 24.04.2025 |   [1] | Google Drive: "42 Vienna Students"        |
  | 24.04.2025 | 24.04.2025 |   [2] | G.D.: "42 Vienna Students - Menu Cantine  |
- 
 
 [2]: https://drive.google.com/drive/folders/1XBrL2TjRpHtKlHeaowvLImj8B9txRid-
 [1]: https://drive.google.com/drive/folders/1-ZTMyc2dK3cBSw3ASqRDQBj_ntzq3mOy
