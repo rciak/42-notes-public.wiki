@@ -18,6 +18,8 @@
         git rm .gitignore
         ```
 
+    7. *libft* is present a directory (not just a symbolic link to a directory).
+
 3. **Makefiles:**
     1. *.Phony rule(s)* is /are correct.
     2. *targets built* correctly and no *unneccesary relinking* happens
