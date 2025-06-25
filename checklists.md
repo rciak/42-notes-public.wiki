@@ -60,7 +60,6 @@
         * `--leak-check=full`,
         * `--show-leak-kinds=all`,
         * `--track-origins=yes` (if this does not slow down speed too much).
-    or with a suitable subset of the flags over there.
 
     3. *funcheck -acobs* was used (or a suitable subselection of flags),
       where the longer version of the flags are:
