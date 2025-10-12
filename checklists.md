@@ -4,21 +4,30 @@
 2. **Normconformity:**
     1. *Norminette* check passed.
     2. *(\*) - items* of norm pdf checked.
-    3. *42-Header* present and ok in ...
+    3. *Header protection ok?*
+        * In orignal headers?
+        * Name addopted in `_bonus.h`?
+    4. *includes aus Makefile entfernt* ...
+        * def_headers.mk --> Makefile
+        * def_sources.mk --> Makefile
+    5. *42-Header* present and ok in ...
         * Makefile, makefile,
         * `*.h` files,
         * `*.c` files.
-    4. *helper functions* encapsulated as `static` when in the same file.
-    5. *Forbidden functions* checks
+    6. *helper functions* encapsulated as `static` when in the same file.
+    7. *Forbidden functions* checks
         `nm -s` resp. `nm -us` passed.
-    6. *No unccessary files* ensured, e.g.
+    8. *No unccessary files* ensured, e.g.
 
         ```bash
         git ls-files
         git rm .gitignore
+        git rm -fr tests
+        git rm -fr makefile
+        git rm -fr makefile_dir
         ```
 
-    7. *libft* is present a directory (not just a symbolic link to a directory).
+    9.  *libft* is present a directory (not just a symbolic link to a directory).
 
 3. **Makefiles:**
     1. *.Phony rule(s)* is /are correct.
