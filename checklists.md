@@ -65,6 +65,7 @@
     2. *valgrind* was used with the following flags or a suitable subset of them:
         * `--error-limit=no`,
         * `--show-error-list=yes`,
+        * `--trace-children=yes`,
         * `--track-fds=yes`,
         * `--leak-check=full`,
         * `--show-leak-kinds=all`,
