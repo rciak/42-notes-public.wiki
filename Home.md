@@ -1,7 +1,8 @@
 # 🖖 Welcome to the wiki 42-notes-public! 🌐
 
 This main page provides useful links. Other pages of this wiki can be accessed
-via the Table of Content
+via the
+[Table of Content on github](https://github.com/rciak/42-notes-public/wiki)
 
 # Links related to 42 Vienna
 
