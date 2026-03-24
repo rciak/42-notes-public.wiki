@@ -1,4 +1,10 @@
-## Debug
+# 🖖 Welcome to a collection of hopeful useful notes 🌐
+
+This page collects notes, starting from 24.03.2026. For listing the subsections
+check the
+[Table of Content on github](https://github.com/rciak/42-notes-public/wiki).
+
+## Debugging
 
 ### gdb
 
