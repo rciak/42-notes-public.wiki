@@ -29,5 +29,5 @@ check the
   set follow-fork-mode child
 
   info inferiors
-  inferiors <num>
+  inferior <num>
   ```
