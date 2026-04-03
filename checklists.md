@@ -97,13 +97,11 @@
         * `--show-leak-kinds=all`,
         * `--track-origins=yes` (if this does not slow down speed too much).
 
-           E.g.
+        E.g.
 
-              ```bash
-              valgrind --error-limit=no --show-error-list=yes
-                       --trace-children=yes --track-fds=yes
-                       --leak-check=full --show-leak-kinds=all --track-origins=yes
-              ```
+        ```bash
+        valgrind --error-limit=no --show-error-list=yes --trace-children=yes --track-fds=yes --leak-check=full --show-leak-kinds=all --track-origins=yes
+        ```
 
         **Warning:** Do not use vagrind on binaries that were built using 
         fsanitize flags!
