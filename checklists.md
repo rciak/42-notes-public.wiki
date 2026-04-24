@@ -89,22 +89,33 @@
           (additional *separate* debug built for those 42 projects where meaningfull,
            e.g. for philosophers)
     2. *valgrind* was used with the following flags or a suitable subset of them:
-        * `--error-limit=no`,
-        * `--show-error-list=yes`,
-        * `--read-var-info=yes`,
-        * `--errors-for-leak-kinds=all`
-        * `--trace-children=yes`,
-        * `--track-fds=all`,
-        * `--leak-check=full`,
-        * `--show-leak-kinds=all`,
-        * `--read-var-info=yes`,
-        * `--track-origins=yes` (if this does not slow down speed too much),
-        * also `--suppressions=...` if a suppression file is available.
 
-        E.g.
+        * Output Settings:
+          * `--error-limit=no`,
+          * `--show-error-list=yes`,
+
+        * Analysis scope: Also consider child processes
+          * `--trace-children=yes`,
+
+        * Analysis quality:
+           * `--track-origins=yes`, (if this does not slow down speed too much),
+           * `--read-var-info=yes`,
+
+        * Memory Leaks treatment:
+           * `--leak-check=full`,
+           * `--show-leak-kinds=all`,
+           * `--errors-for-leak-kinds=all`,
+
+        * Filedescriptors:
+           * `--track-fds=all`
+
+        * In case of an available suppresion file:
+           * `--suppressions=` followed by the suppresion file
+
+        All those flags except the last one in one command:
 
         ```bash
-        valgrind --error-limit=no --show-error-list=yes --read-var-info=yes --errors-for-leak-kinds=all --trace-children=yes --track-fds=all --leak-check=full --show-leak-kinds=all --track-origins=yes
+        valgrind --error-limit=no --show-error-list=yes --trace-children=yes --track-origins=yes --read-var-info=yes --leak-check=full --show-leak-kinds=all --errors-for-leak-kinds=all --track-fds=all
         ```
 
         **Warning:** Do not use valgrind on binaries that were built using 
