@@ -107,7 +107,7 @@
         valgrind --error-limit=no --show-error-list=yes --read-var-info=yes --errors-for-leak-kinds=all --trace-children=yes --track-fds=all --leak-check=full --show-leak-kinds=all --track-origins=yes
         ```
 
-        **Warning:** Do not use vagrind on binaries that were built using 
+        **Warning:** Do not use valgrind on binaries that were built using 
         fsanitize flags!
 
     3. *funcheck -acobs* was used (or a suitable subselection of flags),
