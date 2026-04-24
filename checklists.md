@@ -92,7 +92,7 @@
         * `--error-limit=no`,
         * `--show-error-list=yes`,
         * `--trace-children=yes`,
-        * `--track-fds=yes`,
+        * `--track-fds=all`,
         * `--leak-check=full`,
         * `--show-leak-kinds=all`,
         * `--track-origins=yes` (if this does not slow down speed too much).
