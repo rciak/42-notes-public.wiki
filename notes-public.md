@@ -1,16 +1,17 @@
-# 🖖 Welcome to a collection of hopeful useful notes 🌐
+# 🖖 Welcome to a collection of hopefully useful notes 🌐
 
 This page collects notes, starting from 24.03.2026.
-The below table just list the section of this page.
-For listing the subsections
-check the
-[Table of Content on github](https://github.com/rciak/42-notes-public/wiki).
+The table below lists the sections of this page.
+To see the subsections, check the
+[Table of Contents on GitHub](https://github.com/rciak/42-notes-public/wiki).
 
  | Created    | Changed    | Link  | Description |
  | ---------: | ---------: | ----: | :---------- |
  | 24.04.2026 | 24.04.2026 |   [1] | Debugging                                 |
+ | 06.08.2026 | 06.08.2026 |   [2] | Git                                       |
 
 [1]: https://github.com/rciak/42-notes-public/wiki/notes-public#debugging
+[2]: https://github.com/rciak/42-notes-public/wiki/notes-public#git
 
 ## Debugging
 
@@ -30,4 +31,15 @@ check the
 
   info inferiors
   inferior <num>
+  ```
+
+## Git
+
+* **Rename a branch** locally and remotely (Caution if others involved!), say  
+  *r05_test_infra --> r07_test_infra*
+  ```git
+  git branch -m r05_test_infra r07_test_infra
+  git checkout r07_test_infra
+  git push origin -u r07_test_infra
+  git push origin --delete r05_test_infra
   ```
