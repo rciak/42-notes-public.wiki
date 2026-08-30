@@ -42,4 +42,5 @@ To see the subsections, check the
   git checkout r07_test_infra
   git push origin -u r07_test_infra
   git push origin --delete r05_test_infra
+  git fetch -p
   ```
