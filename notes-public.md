@@ -44,3 +44,10 @@ To see the subsections, check the
   git push origin --delete r05_test_infra
   git fetch -p
   ```
+
+* **A local "gitignore" file**
+  Instead of `.gitignore` edit
+
+  ```.git/info/exclude```
+
+  If `git status` still shows a file of the excluded type wait either till the index gets updated or use `git update-index --assume-unchanged`
