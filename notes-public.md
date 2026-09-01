@@ -33,6 +33,25 @@ To see the subsections, check the
   inferior <num>
   ```
 
+### valgrind
+
+* Tell valgrind to regard a memory area as uninitialised via
+  ```C
+	VALGRIND_MAKE_MEM_UNDEFINED
+  ```
+
+  Sample code:
+  ```C
+	# include <valgrind/memcheck.h>
+
+	ft_memset(&c3dst, 0, sizeof(c3dst));
+	#ifdef DEBUG
+		VALGRIND_MAKE_MEM_UNDEFINED(&c3dst, sizeof(c3dst));
+	#endif
+	if (c3dst.wnd == (void*) 0)          // on DEBUG Valgrind warns despite memset: uninitialized...
+		c3dst.wnd = (void*) 1;
+  ```
+
 ## Git
 
 * **Rename a branch** locally and remotely (Caution if others involved!), say  
