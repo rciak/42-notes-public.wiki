@@ -15,13 +15,14 @@ To see the subsections, check the
 
 ## Debugging
 
-### gdb
+### gdb - Basic stuff
 
 #### Useful **command line options**
-  * `--tui` starts in a nice **split screen mode** allowing to
-    *see the source code better*
-    * `CTRL+X, O` --> *Switch subwindows* (`O` like **o**thers)
-  * `--args` for debugging a programm that needs command line arguments, e.g.
+
+* `--tui` starts in a nice **split screen mode** allowing to
+  *see the source code better*
+  * `CTRL+X, O` --> *Switch subwindows* (`O` like **o**thers)
+* `--args` for debugging a programm that needs command line arguments, e.g.
 
   ```bash
   gdb --tui --args ./cub3d maps/test3.ber
@@ -30,13 +31,15 @@ To see the subsections, check the
 #### Printing variables
 
 *Selective printing* can be done with
-  * `print <variable>`
-  * `print <*pointer_to_struct>`
 
-  To print the *arguments*, resp. the *local variables* of the function
-  that is currently active (on stack) use
-  * `print args`
-  * `print local`
+* `print <variable>`
+* `print <*pointer_to_struct>`
+
+To print the *arguments*, resp. the *local variables* of the function
+that is currently active (on stack) use
+
+* `print args`
+* `print local`
 
 #### Help
 
@@ -53,6 +56,30 @@ To see the subsections, check the
   info inferiors
   inferior <num>
   ```
+
+### gdb - for debugging functions called in criterion tests
+
+* Compile everything with `-g3` and  `-O0` flags
+* Lauch gdb via something like
+
+  ```bash
+  CRITERION_NO_ISOLATION=1 gdb --tui ./find_wall_run
+  ```
+
+* Execute something like
+
+  ```gdb
+  set detach-on-fork off
+  set schedule-multiple on
+  break find_wall
+  run
+  handle SIGSTOP nostop pass
+  continue
+  handle SIGCONT nostop pass
+  continue
+  ```
+
+
 
 ### valgrind
 
