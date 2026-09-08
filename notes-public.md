@@ -17,13 +17,34 @@ To see the subsections, check the
 
 ### gdb
 
-* Help
+#### Useful **command line options**
+  * `--tui` starts in a nice **split screen mode** allowing to
+    *see the source code better*
+    * `CTRL+X, O` --> *Switch subwindows* (`O` like **o**thers)
+  * `--args` for debugging a programm that needs command line arguments, e.g.
+
+  ```bash
+  gdb --tui --args ./cub3d maps/test3.ber
+  ```
+
+#### Printing variables
+
+*Selective printing* can be done with
+  * `print <variable>`
+  * `print <*pointer_to_struct>`
+
+  To print the *arguments*, resp. the *local variables* of the function
+  that is currently active (on stack) use
+  * `print args`
+  * `print local`
+
+#### Help
 
   ```gdb
   apropos
   ```
 
-* Debugging children
+#### Debugging children
 
   ```gdb
   set detach-on-fork off
@@ -36,8 +57,9 @@ To see the subsections, check the
 ### valgrind
 
 * Tell valgrind to regard a memory area as uninitialised via
+
   ```C
-	VALGRIND_MAKE_MEM_UNDEFINED
+  VALGRIND_MAKE_MEM_UNDEFINED
   ```
 
   Sample code:
