@@ -38,8 +38,8 @@ To see the subsections, check the
 To print the *arguments*, resp. the *local variables* of the function
 that is currently active (on stack) use
 
-* `print args`
-* `print local`
+* `info args`
+* `info locals`
 
 #### Help
 
