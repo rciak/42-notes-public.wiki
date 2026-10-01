@@ -8,7 +8,7 @@ via the
 
  | Created    | Changed    | Link  | Description |
  | ---------: | ---------: | ----: | :---------- |
- | 24.04.2026 | 24.04.2026 |   [3] | Own public notes                          |
+ | 24.04.2026 | 01.10.2026 |   [3] | Own public notes                          |
  | 24.04.2025 | 24.04.2025 |   [2] | G.D.: "42 Vienna Students - Menu Cantine  |
  | 24.04.2025 | 24.04.2025 |   [1] | Google Drive: "42 Vienna Students"        |
 

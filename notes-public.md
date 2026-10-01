@@ -9,9 +9,12 @@ To see the subsections, check the
  | ---------: | ---------: | ----: | :---------- |
  | 24.04.2026 | 24.04.2026 |   [1] | Debugging                                 |
  | 06.08.2026 | 06.08.2026 |   [2] | Git                                       |
+ | 01.10.2026 | 01.10.2026 |   [3] | Evaluations                               |
+
 
 [1]: https://github.com/rciak/42-notes-public/wiki/notes-public#debugging
 [2]: https://github.com/rciak/42-notes-public/wiki/notes-public#git
+[3]: https://github.com/rciak/42-notes-public/wiki/notes-public#evaluations
 
 ## Debugging
 
@@ -119,3 +122,17 @@ that is currently active (on stack) use
   ```.git/info/exclude```
 
   If `git status` still shows a file of the excluded type wait either till the index gets updated or use `git update-index --assume-unchanged`
+
+## Evaluations
+
+This sections serves collects informations that seemed relevant to provide
+good evaluations for 42 projects.
+
+### C projects - General
+
+* **Undefined Behaviour**: Good stuff by Kamilla (mhuszar)
+  * [Discord: projects: RFC | Failing for UB][failing_for_UB]
+  * [A Hitchhiker's Guide to Undefined Behavior][mhus_undefined_behaviour]
+
+[failing_for_UB]: https://discord.com/channels/1026201148803260527/1500873535130697731/1500873535130697731
+[mhus_undefined_behaviour]: https://github.com/leske42/Foundations/blob/main/UB%2FREADME.md
